@@ -1,6 +1,6 @@
-# GitHub 收藏 · 核心 8
+# GitHub 收藏 · 核心 9
 
-从 X 上介绍开源项目的帖子里精选出来的 8 个仓库，每个都写清了「为什么存、什么时候用」。
+从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
 完整候选有 35 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
 
 整理：Anna · 2026-12-02
@@ -45,6 +45,10 @@ Google 官方的 Gemini API 教程与示例合集，从模型调用到图片生�
 OpenAI 的本地语音转文字，离线运行、不用 API Key，模型从小到大六档可选。
 **什么时候用**：会议录音、访谈录音转文字稿，数据不出本机。
 
+### [LocalSend](https://github.com/localsend/localsend)
+开源跨平台传文件工具，全平台版 AirDrop：设备连同一个局域网就能互传，不用联网、不用服务器中转，iPhone、安卓、Windows、Mac、Linux 全支持，10 万星的成熟项目。
+**什么时候用**：iPhone 和 Windows 电脑之间传照片、大文件时，替代微信文件传输助手和数据线；办公室几台设备互传也行。
+
 ---
 
 来源帖（2026-11-29 至 12-01）：
@@ -52,3 +56,4 @@ OpenAI 的本地语音转文字，离线运行、不用 API Key，模型从小�
 - 阿蔺 @alin_zone《谷歌 4 个官方开源项目》https://x.com/alin_zone/status/2127672655109382497
 - AI实践笔记 @AIPracticalNote https://x.com/AIPracticalNote/status/2127282758355718195
 - Kunal @kunal_twts《AI 剪视频开源全套》https://x.com/kunal_twts/status/2127045483290153329
+- 2026-12-04 追加 LocalSend：老板在 GitHub 上自己看到，点选收藏
