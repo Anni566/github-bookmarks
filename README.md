@@ -1,4 +1,4 @@
-# GitHub 收藏 · 核心 9
+# GitHub 收藏 · 核心 11
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
 完整候选有 35 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
@@ -29,6 +29,10 @@ Google 官方开源的终端 AI 编程 Agent，个人用户登录 Google 账号�
 给编程 Agent 用的本地视频剪辑技能包（42 个 ffmpeg 工具）：剪切、字幕、改比例、导各平台格式，全程本地、无 API Key。被两条不同的帖子重复推荐。
 **什么时候用**：以后做公司宣传视频、口播成片时，让 Agent 直接剪。
 
+### [Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+让 AI Agent 直接搜 X、Reddit、YouTube、小红书、B 站、V2EX 等平台热门内容的工具箱，拿回来的是整理好的结构化数据，不用自己写爬虫。
+**什么时候用**：想让 Agent 帮你摸 X / 小红书上的热点、做选题调研时。注意它不覆盖抖音搜索；登录用的平台会复用浏览器登录，建议用小号。
+
 ## 学习
 
 ### [cookbook](https://github.com/google-gemini/cookbook)
@@ -49,6 +53,10 @@ OpenAI 的本地语音转文字，离线运行、不用 API Key，模型从小�
 开源跨平台传文件工具，全平台版 AirDrop：设备连同一个局域网就能互传，不用联网、不用服务器中转，iPhone、安卓、Windows、Mac、Linux 全支持，10 万星的成熟项目。
 **什么时候用**：iPhone 和 Windows 电脑之间传照片、大文件时，替代微信文件传输助手和数据线；办公室几台设备互传也行。
 
+### [social-auto-upload](https://github.com/dreammis/social-auto-upload)
+多平台视频 / 图文发布工具，支持抖音、快手、小红书、B 站、视频号等，登录一次后命令行就能发，还能定时发。
+**什么时候用**：以后做多平台分发矩阵时参考。注意它用保存的登录会话自动发布，容易触发短信验证，批量发有封号风险；竹林炊烟的正式作品仍坚持在 App 里亲手发。
+
 ---
 
 来源帖（2026-11-29 至 12-01）：
@@ -57,3 +65,4 @@ OpenAI 的本地语音转文字，离线运行、不用 API Key，模型从小�
 - AI实践笔记 @AIPracticalNote https://x.com/AIPracticalNote/status/2127282758355718195
 - Kunal @kunal_twts《AI 剪视频开源全套》https://x.com/kunal_twts/status/2127045483290153329
 - 2026-12-04 追加 LocalSend：老板在 GitHub 上自己看到，点选收藏
+- 2026-12-05 追加 Agent-Reach、social-auto-upload：X @AvaLin88《Muse 做抖音美女号》帖里的两个项目，老板点选收藏
