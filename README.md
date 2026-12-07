@@ -1,4 +1,4 @@
-# GitHub 收藏 · 核心 12
+# GitHub 收藏 · 核心 13
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
 完整候选有 35 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
@@ -32,6 +32,10 @@ Google 官方开源的终端 AI 编程 Agent，个人用户登录 Google 账号�
 ### [Agent-Reach](https://github.com/Panniantong/Agent-Reach)
 让 AI Agent 直接搜 X、Reddit、YouTube、小红书、B 站、V2EX 等平台热门内容的工具箱，拿回来的是整理好的结构化数据，不用自己写爬虫。
 **什么时候用**：想让 Agent 帮你摸 X / 小红书上的热点、做选题调研时。注意它不覆盖抖音搜索；登录用的平台会复用浏览器登录，建议用小号。
+
+### [OpenMausBot](https://github.com/milind-soni/OpenMausBot)
+开源版 Grok Bot：一个聊天软件，里面每个联系人都是一个真正的 AI Agent（背后跑 Claude 或 Codex），各有各的性格、模型、电脑和能接的 App，像聊天一样使唤它们干活；本地优先，数据存在本机，动真格之前会先弹卡片问你批不批准。
+**什么时候用**：想自己搭一个 Grok Bot 那样的 Agent 团队、不用等官方邀请的时候。注意它要配 Claude / Codex 或 Grok Build 的登录才能跑，桌面版在 Mac、Windows、Ubuntu 上都有。
 
 ## 学习
 
@@ -71,3 +75,4 @@ AI 驱动的 GitHub Star 管理工具：把收藏的仓库自动生成摘要、�
 - 2026-12-04 追加 LocalSend：老板在 GitHub 上自己看到，点选收藏
 - 2026-12-05 追加 Agent-Reach、social-auto-upload：X @AvaLin88《Muse 做抖音美女号》帖里的两个项目，老板点选收藏
 - 2026-12-08 追加 GithubStarsManager：老板直接点名收藏
+- 2026-12-08 追加 OpenMausBot：老板发来链接、自己复刻后点选收藏
