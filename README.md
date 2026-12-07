@@ -1,4 +1,4 @@
-# GitHub 收藏 · 核心 11
+# GitHub 收藏 · 核心 12
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
 完整候选有 35 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
@@ -57,6 +57,10 @@ OpenAI 的本地语音转文字，离线运行、不用 API Key，模型从小�
 多平台视频 / 图文发布工具，支持抖音、快手、小红书、B 站、视频号等，登录一次后命令行就能发，还能定时发。
 **什么时候用**：以后做多平台分发矩阵时参考。注意它用保存的登录会话自动发布，容易触发短信验证，批量发有封号风险；竹林炊烟的正式作品仍坚持在 App 里亲手发。
 
+### [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager)
+AI 驱动的 GitHub Star 管理工具：把收藏的仓库自动生成摘要、打标签、分类，能按意思语义搜索，还能追踪发版更新、直接问某个仓库的问题；数据全存本地，支持 Mac / Windows / Linux 桌面端和 Docker 自托管。
+**什么时候用**：Star 攒多了找不到东西的时候，用它整理、搜索和盯新版。AI 摘要、分类、问答要配 API Key（支持 DeepSeek、OpenRouter 等，或本地 Ollama 不用 Key）；不配也能当普通 Star 管理器用。
+
 ---
 
 来源帖（2026-11-29 至 12-01）：
@@ -66,3 +70,4 @@ OpenAI 的本地语音转文字，离线运行、不用 API Key，模型从小�
 - Kunal @kunal_twts《AI 剪视频开源全套》https://x.com/kunal_twts/status/2127045483290153329
 - 2026-12-04 追加 LocalSend：老板在 GitHub 上自己看到，点选收藏
 - 2026-12-05 追加 Agent-Reach、social-auto-upload：X @AvaLin88《Muse 做抖音美女号》帖里的两个项目，老板点选收藏
+- 2026-12-08 追加 GithubStarsManager：老板直接点名收藏
