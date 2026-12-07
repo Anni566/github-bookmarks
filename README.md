@@ -87,6 +87,12 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 ### [Relaticle](https://github.com/Anni566/relaticle)（原仓库 [relaticle/relaticle](https://github.com/relaticle/relaticle)）
 专门给 AI Agent 用的 CRM，Laravel + Filament，原生带 MCP，Agent 能直接读写客户、商机数据，★1,962。**状态**：待测试。
 
+### [NocoBase](https://github.com/Anni566/nocobase)（原仓库 [nocobase/nocobase](https://github.com/nocobase/nocobase)）
+开源低代码平台，★25,160，国内团队出品，能用 CRM 模板搭出客户管理系统。**状态**：待测试；注意它是平台不是现成的 CRM，真要搭再动手。
+
+### [OpenOutreach](https://github.com/Anni566/OpenOutreach)（原仓库 [eracle/OpenOutreach](https://github.com/eracle/OpenOutreach)）
+开源 AI 拓客工具，★3,978，描述产品后自动找匹配的 B2B 客户、解释为什么合适。**状态**：待测试；外贸冷启动找新客户用，跟拓老客户不沾边，先放着。
+
 ---
 
 来源帖（2026-11-29 至 12-01）：
@@ -99,3 +105,4 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 - 2026-12-08 追加 GithubStarsManager：老板直接点名收藏
 - 2026-12-08 追加 OpenMausBot：老板发来链接、自己复刻后点选收藏
 - 2026-12-08 追加 CRM 定制备选 6 个：Twenty、Comp AI CRM、CordysCRM、Krayin、EspoCRM、Relaticle，全部复刻到 Anni566 账号，逐个测试后选定定制
+- 2026-12-08 追加 NocoBase、OpenOutreach：老板点名复刻，同样收进定制备选
