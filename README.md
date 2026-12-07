@@ -65,6 +65,28 @@ OpenAI 的本地语音转文字，离线运行、不用 API Key，模型从小�
 AI 驱动的 GitHub Star 管理工具：把收藏的仓库自动生成摘要、打标签、分类，能按意思语义搜索，还能追踪发版更新、直接问某个仓库的问题；数据全存本地，支持 Mac / Windows / Linux 桌面端和 Docker 自托管。
 **什么时候用**：Star 攒多了找不到东西的时候，用它整理、搜索和盯新版。AI 摘要、分类、问答要配 API Key（支持 DeepSeek、OpenRouter 等，或本地 Ollama 不用 Key）；不配也能当普通 Star 管理器用。
 
+## CRM 定制备选（已复刻，待逐个测试）
+
+2026-12-08 复刻到 Anni566 账号，逐个部署测试，选定后再按公司需求定制修改。Twenty 已在 209 上部署在用，复刻是为了以后改代码做准备；Django CRM 已在 lenon-py 上测过，不再复刻。
+
+### [Twenty](https://github.com/Anni566/twenty)（原仓库 [twentyhq/twenty](https://github.com/twentyhq/twenty)）
+开源 CRM 里的头牌，AI 原生，★61,991。**状态**：已在 209 上部署在用（crm.ansen.eu.cc），待定定制方向。
+
+### [Comp AI CRM](https://github.com/Anni566/crm)（原仓库 [trycompai/crm](https://github.com/trycompai/crm)）
+为 AI Agent 设计的新派 CRM，★12,388。**状态**：待测试。
+
+### [CordysCRM](https://github.com/Anni566/CordysCRM)（原仓库 [1Panel-dev/CordysCRM](https://github.com/1Panel-dev/CordysCRM)）
+飞致云（1Panel 团队）的中文原生 AI CRM，Docker 一行命令部署，支持企微、钉钉、飞书，★2,890。**状态**：待测试，最贴合国内小团队。
+
+### [Krayin](https://github.com/Anni566/laravel-crm)（原仓库 [krayin/laravel-crm](https://github.com/krayin/laravel-crm)）
+Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290。**状态**：待测试。
+
+### [EspoCRM](https://github.com/Anni566/espocrm)（原仓库 [espocrm/espocrm](https://github.com/espocrm/espocrm)）
+天生为定制而生，不写代码就能加字段、加实体、配工作流，★3,704。**状态**：待测试。
+
+### [Relaticle](https://github.com/Anni566/relaticle)（原仓库 [relaticle/relaticle](https://github.com/relaticle/relaticle)）
+专门给 AI Agent 用的 CRM，Laravel + Filament，原生带 MCP，Agent 能直接读写客户、商机数据，★1,962。**状态**：待测试。
+
 ---
 
 来源帖（2026-11-29 至 12-01）：
@@ -76,3 +98,4 @@ AI 驱动的 GitHub Star 管理工具：把收藏的仓库自动生成摘要、�
 - 2026-12-05 追加 Agent-Reach、social-auto-upload：X @AvaLin88《Muse 做抖音美女号》帖里的两个项目，老板点选收藏
 - 2026-12-08 追加 GithubStarsManager：老板直接点名收藏
 - 2026-12-08 追加 OpenMausBot：老板发来链接、自己复刻后点选收藏
+- 2026-12-08 追加 CRM 定制备选 6 个：Twenty、Comp AI CRM、CordysCRM、Krayin、EspoCRM、Relaticle，全部复刻到 Anni566 账号，逐个测试后选定定制
