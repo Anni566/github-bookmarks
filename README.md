@@ -1,4 +1,4 @@
-# GitHub 收藏 · 核心 15
+# GitHub 收藏 · 核心 16
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
 完整候选有 35 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
@@ -20,6 +20,10 @@
 ### [gemini-cli](https://github.com/google-gemini/gemini-cli)
 Google 官方开源的终端 AI 编程 Agent，个人用户登录 Google 账号即可用，不一定要配 API Key。
 **什么时候用**：想在终端里让 AI 写代码、改项目、排查问题时，先试这个。
+
+### [gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)
+Google 官方实验版 Gemini API 命令行：给已有 Agent 装 Gemini 能力，文本、多模态分析、生图、配音、音乐、视频、转录、后台托管 Agent，一个二进制全包，还自带技能安装和 --dry-run 预览。
+**什么时候用**：想给抖音配音、批量生图，或把 Gemini key 升付费档后用媒体能力时。注意免费档只能跑 gemini-4-hydrogen，默认模型和生图/生视频/音乐都要付费 key；现有 Gemini 连接器已够文本用，先收藏未安装。
 
 ### [Playwright](https://github.com/microsoft/playwright)
 微软出品的浏览器自动化框架，能让 Agent 自己开真实浏览器跑页面、截图验收。
@@ -116,3 +120,4 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 - 2026-12-08 追加 NocoBase、OpenOutreach：老板点名复刻，同样收进定制备选
 - 2026-12-11 追加 Concat：老板发来链接点选收藏
 - 2026-12-11 追加 Muse控制台：老板发来链接点选收藏
+- 2026-12-12 追加 gemini-api-cli：老板发来链接点选收藏（未安装，媒体能力需付费 key）
