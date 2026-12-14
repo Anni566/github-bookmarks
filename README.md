@@ -126,3 +126,17 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 - 2026-12-11 追加 Muse控制台：老板发来链接点选收藏
 - 2026-12-12 追加 gemini-api-cli：老板发来链接点选收藏（未安装，媒体能力需付费 key）
 - 2026-12-14 追加 cobalt：老板发来链接点选收藏
+
+## CRM 选型备选（2026-12-08 评估，fork 已清理 2026-12-15）
+
+公司 CRM 选型时 fork 评估过的备选，最终选定 Twenty（已部署运行，fork 保留）。
+以下备选的 fork 已删除，留上游链接备查，需要时重新 fork 即可：
+
+- [NocoBase](https://github.com/nocobase/nocobase) — 开源低代码平台，可自建业务系统
+- [Comp AI CRM](https://github.com/trycompai/crm) — 面向 AI 的开源 CRM
+- [CordysCRM](https://github.com/1Panel-dev/CordysCRM) — 飞致云出品的开源 AI CRM
+- [Relaticle](https://github.com/relaticle/relaticle) — AI Agent 可读写的开源 CRM
+- [EspoCRM](https://github.com/espocrm/espocrm) — 成熟的开源 CRM
+- [Krayin CRM](https://github.com/krayin/laravel-crm) — Laravel 生态的开源 CRM
+- [OpenOutreach](https://github.com/eracle/OpenOutreach) — B2B 获客 AI Agent
+- 2026-12-15 清理 CRM 选型落选 fork 7 个（nocobase、crm、CordysCRM、relaticle、espocrm、laravel-crm、OpenOutreach），上游链接收进本收藏；Twenty 为选定方案，fork 保留
