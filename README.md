@@ -1,4 +1,4 @@
-# GitHub 收藏 · 核心 17
+# GitHub 收藏 · 核心 18
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
 完整候选有 35 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
@@ -44,6 +44,10 @@ Google 官方实验版 Gemini API 命令行：给已有 Agent 装 Gemini 能力�
 ### [OpenMausBot](https://github.com/milind-soni/OpenMausBot)
 开源版 Grok Bot：一个聊天软件，里面每个联系人都是一个真正的 AI Agent（背后跑 Claude 或 Codex），各有各的性格、模型、电脑和能接的 App，像聊天一样使唤它们干活；本地优先，数据存在本机，动真格之前会先弹卡片问你批不批准。
 **什么时候用**：想自己搭一个 Grok Bot 那样的 Agent 团队、不用等官方邀请的时候。注意它要配 Claude / Codex 或 Grok Build 的登录才能跑，桌面版在 Mac、Windows、Ubuntu 上都有。
+
+### [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills)
+把 AI Agent 变成「AI 科学家」的技能库：177 个技能加 100 多个科学数据库，6 万星，MIT 开源。生物、医学、药物发现占大半，跟咱们无关；数据分析与可视化、工程仿真、材料化学、科学写作与文献综述、研究方法这几类对能源咨询有用。
+**什么时候用**：做数据分析、查文献、写报告需要专业流程时，挑这几类里的单个技能审过再装，不要全装。老板 2026-12-17 发来链接点选收藏（未安装）。
 
 ## 学习
 
@@ -126,17 +130,4 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 - 2026-12-11 追加 Muse控制台：老板发来链接点选收藏
 - 2026-12-12 追加 gemini-api-cli：老板发来链接点选收藏（未安装，媒体能力需付费 key）
 - 2026-12-14 追加 cobalt：老板发来链接点选收藏
-
-## CRM 选型备选（2026-12-08 评估，fork 已清理 2026-12-15）
-
-公司 CRM 选型时 fork 评估过的备选，最终选定 Twenty（已部署运行，fork 保留）。
-以下备选的 fork 已删除，留上游链接备查，需要时重新 fork 即可：
-
-- [NocoBase](https://github.com/nocobase/nocobase) — 开源低代码平台，可自建业务系统
-- [Comp AI CRM](https://github.com/trycompai/crm) — 面向 AI 的开源 CRM
-- [CordysCRM](https://github.com/1Panel-dev/CordysCRM) — 飞致云出品的开源 AI CRM
-- [Relaticle](https://github.com/relaticle/relaticle) — AI Agent 可读写的开源 CRM
-- [EspoCRM](https://github.com/espocrm/espocrm) — 成熟的开源 CRM
-- [Krayin CRM](https://github.com/krayin/laravel-crm) — Laravel 生态的开源 CRM
-- [OpenOutreach](https://github.com/eracle/OpenOutreach) — B2B 获客 AI Agent
-- 2026-12-15 清理 CRM 选型落选 fork 7 个（nocobase、crm、CordysCRM、relaticle、espocrm、laravel-crm、OpenOutreach），上游链接收进本收藏；Twenty 为选定方案，fork 保留
+- 2026-12-17 追加 Scientific Agent Skills：老板发来链接点选收藏（未安装，挑数据分析/工程/文献类单装）
