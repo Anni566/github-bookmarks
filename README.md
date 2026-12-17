@@ -1,4 +1,4 @@
-# GitHub 收藏 · 核心 22
+# GitHub 收藏 · 核心 23
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
 完整候选有 35 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
@@ -101,6 +101,17 @@ Mac 原生 App 精选清单，约 2000 星：只收 Swift/SwiftUI 写的原生�
 原 Camoufox 改名升级：基于 Firefox 的开源反检测浏览器，约 1.47 万星。每次启动生成真实设备指纹、底层伪装，Playwright 驱动，为抓取和 AI Agent 设计。旧包 camoufox 仍可用但装的是新版，只留新的。
 **什么时候用**：云浏览器被 Cloudflare 拦的站（Cloady、V2EX）试它；IP 仍是机房 IP，效果实测。2026-12-18 已装 Python 包 0.5.12，浏览器本体下载被 GitHub 限流待重试。老板发来链接点选。
 
+### AI 副业素材库（7 个仓库，2026-12-18 整理收藏）
+老板发来 X 帖推荐的 7 个找副业方向的仓库，不收藏帖子、只收藏库：
+1. [AI 搞钱手册](https://github.com/XiaomingX/ai-money-maker-handbook) — AI 变现方法合集，约 1.33 万星；最贴的是「AI 咨询与顾问」给传统企业做降本增效，契合咨询公司拓老客户。视频搬运/论文代写/发卡站别碰。
+2. [闲鱼 AI 智能监控](https://github.com/Usagi-org/ai-goofish-monitor) — 盯闲鱼上新捡漏二手套利，费时，优先级低。
+3. [全球远程工作指南](https://github.com/lukasz-madon/awesome-remote-job) — 海外远程招聘平台与自由职业资源汇总。
+4. [Telegram 资源库](https://github.com/AZeC4/TelegramGroup) — 10000+ TG 群组/频道/机器人收录，挖海外项目用。
+5. [开源宝藏大全 awesome](https://github.com/sindresorhus/awesome) — 开源项目超级导航，找工具和创业灵感。
+6. [量化交易资源库](https://github.com/paperswithbacktest/awesome-systematic-trading) — 量化策略与回测资料，风险高，不适合老板。
+7. [全球公开数据集](https://github.com/awesomedata/awesome-public-datasets) — 各行业公开数据，做市场调研、行业分析、给客户出报告的素材，优先级最高。
+**什么时候用**：找副业/新业务方向时翻；仓库是素材库不保证赚钱。老板 2026-12-18 要求整理收藏这些库。
+
 ## CRM 定制备选（已复刻，待逐个测试）
 
 2026-12-08 复刻到 Anni566 账号，逐个部署测试，选定后再按公司需求定制修改。Twenty 已在 209 上部署在用，复刻是为了以后改代码做准备；Django CRM 已在 lenon-py 上测过，不再复刻。
@@ -151,3 +162,4 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 - 2026-12-18 追加 Firecrawl Skills：老板发来接入说明点选收藏，免 key 免费档实测限流，未注册 API key
 - 2026-12-18 追加 Muse 技能与玩法大全 X 长帖：老板发来点选收藏
 - 2026-12-18 追加 Camoucat（原 Camoufox 改名）：老板发来链接点选，包已装、本体下载限流待重试
+- 2026-12-18 追加 AI 副业素材库 7 个仓库（搞钱手册/闲鱼监控/远程工作/TG资源库/awesome/量化交易/公开数据集）：老板要求不收藏帖子、整理收藏这些库
