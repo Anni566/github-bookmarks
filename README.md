@@ -1,4 +1,4 @@
-# GitHub 收藏 · 核心 18
+# GitHub 收藏 · 核心 19
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
 完整候选有 35 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
@@ -85,6 +85,10 @@ AI 驱动的 GitHub Star 管理工具：把收藏的仓库自动生成摘要、�
 视频下载工具，4.8 万星：粘贴 YouTube、X、TikTok、Instagram 等链接就能把视频、音乐下下来，无广告、免费、不用账号。
 **什么时候用**：刷到好素材一键保存，不用录屏；有公开站 cobalt.tools 直接用，也能自己部署。
 
+### [Awesome Native macOS Apps](https://github.com/open-saas-directory/awesome-native-macosx-apps)
+Mac 原生 App 精选清单，约 2000 星：只收 Swift/SwiftUI 写的原生应用，拒绝 Electron 套壳，分 30 多类（剪贴板、窗口管理、截图、PDF、终端等）。新手先装 Rectangle、Maccy、IINA、Mole。注意顶部 Spotlight 是付费赞助位。
+**什么时候用**：有 Mac 或给 Mac 挑软件时照单装。老板 2026-12-17 发来链接点选收藏。
+
 ## CRM 定制备选（已复刻，待逐个测试）
 
 2026-12-08 复刻到 Anni566 账号，逐个部署测试，选定后再按公司需求定制修改。Twenty 已在 209 上部署在用，复刻是为了以后改代码做准备；Django CRM 已在 lenon-py 上测过，不再复刻。
@@ -131,3 +135,4 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 - 2026-12-12 追加 gemini-api-cli：老板发来链接点选收藏（未安装，媒体能力需付费 key）
 - 2026-12-14 追加 cobalt：老板发来链接点选收藏
 - 2026-12-17 追加 Scientific Agent Skills：老板发来链接点选收藏（未安装，挑数据分析/工程/文献类单装）
+- 2026-12-17 追加 Awesome Native macOS Apps：老板发来链接点选收藏
