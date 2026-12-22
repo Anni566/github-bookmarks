@@ -1,7 +1,7 @@
-# GitHub 收藏 · 核心 28
+# GitHub 收藏 · 核心 29
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
-完整候选有 37 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
+完整候选有 38 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
 
 整理：Anna · 2026-12-02
 
@@ -80,6 +80,10 @@ OpenAI 的本地语音转文字，离线运行、不用 API Key，模型从小�
 ### [赛博小雅直播版 cyber-xiaoya-live](https://github.com/cyber-xiaoya/cyber-xiaoya-live)
 数字人直播开源整套：抖音弹幕进来→大模型回复→本机语音合成→Vidu 云端渲染数字人画面口型动作推流，能点播歌曲、自动录播，2286 星，AGPL 免费。门槛：Windows+NVIDIA 显卡≥8GB 显存跑语音、Vidu 按秒计费（1 积分/秒）、大模型 key，形象音色人设全自己准备。
 **什么时候用**：想另开号试数字人直播时参考；竹林炊烟真人黄河口定位不搭，先收藏观望未安装。老板 2026-12-23 点选收藏。
+
+### [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+把任意网站逆向成强类型 API 客户端，原生对接 Claude Code、Codex、Cursor，不用手写脆弱爬虫，直接把网页接口扒成干净 SDK 喂给 AI 调用。
+**什么时候用**：抓没公开 API 的网站数据、做行业数据报告或羊毛情报时参考。老板 2026-12-23 点选收藏（未安装，装前审代码）。
 
 ### [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager)
 AI 驱动的 GitHub Star 管理工具：把收藏的仓库自动生成摘要、打标签、分类，能按意思语义搜索，还能追踪发版更新、直接问某个仓库的问题；数据全存本地，支持 Mac / Windows / Linux 桌面端和 Docker 自托管。
