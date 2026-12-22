@@ -1,7 +1,7 @@
-# GitHub 收藏 · 核心 26
+# GitHub 收藏 · 核心 27
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
-完整候选有 35 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
+完整候选有 36 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
 
 整理：Anna · 2026-12-02
 
@@ -48,6 +48,10 @@ Google 官方实验版 Gemini API 命令行：给已有 Agent 装 Gemini 能力�
 ### [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 把 AI Agent 变成「AI 科学家」的技能库：177 个技能加 100 多个科学数据库，6 万星，MIT 开源。生物、医学、药物发现占大半，跟咱们无关；数据分析与可视化、工程仿真、材料化学、科学写作与文献综述、研究方法这几类对能源咨询有用。
 **什么时候用**：做数据分析、查文献、写报告需要专业流程时，挑这几类里的单个技能审过再装，不要全装。老板 2026-12-17 发来链接点选收藏（未安装）。
+
+### [google/skills](https://github.com/google/skills)
+Google 官方 Agent 技能库，2.66 万星，Apache 开源，几百个技能以 Google Cloud 企业运维为主（GKE、BigQuery、云安全），咱们用 Oracle+Cloudflare，大部分不需要。筛出 5 个可能有用的：Gemini API、Google Developer Knowledge（查官方开发文档）、Firebase Basics、Google Maps Platform（本地商家工具查地图地点）、Sign In With Google（网站谷歌登录）。
+**什么时候用**：需要上面 5 个之一时，单独装那一个、审过代码再装，不要全装。老板 2026-12-23 点选收藏（未安装）。
 
 ## 学习
 
