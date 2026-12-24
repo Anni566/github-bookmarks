@@ -1,4 +1,4 @@
-# GitHub 收藏 · 核心 29
+# GitHub 收藏 · 核心 30
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
 完整候选有 38 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
@@ -84,6 +84,10 @@ OpenAI 的本地语音转文字，离线运行、不用 API Key，模型从小�
 ### [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 把任意网站逆向成强类型 API 客户端，原生对接 Claude Code、Codex、Cursor，不用手写脆弱爬虫，直接把网页接口扒成干净 SDK 喂给 AI 调用。
 **什么时候用**：抓没公开 API 的网站数据、做行业数据报告或羊毛情报时参考。老板 2026-12-23 点选收藏（未安装，装前审代码）。
+
+### [Astryx](https://github.com/meta/astryx)
+Meta 官方开源设计系统，3.7 万星，MIT：内部用了八年、支撑 13000+ 应用的 UI 组件库，150+ 组件、7 套主题、深色模式，专为人和 AI Agent 一起开发设计，Beta。
+**什么时候用**：给老板做网页、空间、CRM 界面时当组件库，界面专业统一。老板 2026-12-24 点选收藏（未安装，用时再装）。
 
 ### [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager)
 AI 驱动的 GitHub Star 管理工具：把收藏的仓库自动生成摘要、打标签、分类，能按意思语义搜索，还能追踪发版更新、直接问某个仓库的问题；数据全存本地，支持 Mac / Windows / Linux 桌面端和 Docker 自托管。
