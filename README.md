@@ -140,36 +140,32 @@ Mac 原生 App 精选清单，约 2000 星：只收 Swift/SwiftUI 写的原生�
 让 Agent 技能自我进化的系统，7378 星，MIT 开源：评估→改进→实测→保留或回滚，核心判据是装上技能后干同一件活是不是真的更好，不是看文档。3.0 用独立评委盲评实跑产出裁决，平局归短的那版，零成本体检脚本扫全部技能找毛病排序。
 **什么时候用**：给 Anna 的自定义技能体检、挑毛病、优化时先跑体检；完整优化要跑 20 多次子 agent，成本高。老板 2026-12-19 发来链接点选收藏；安装被系统执行风险检查拦停，老板说先放着，未安装。
 
-### [AgentPhone skills](https://github.com/AgentPhone-AI/skills)
-给 AI Agent 买美国电话号码、打电话、发收短信的技能，45 星，MIT 开源，走 AgentPhone API 和 MCP，要注册付费买号。
-**什么时候用**：想给 AI 配美国号码做注册验证或外呼时参考；号码是平台虚拟号，银行大平台可能拒，真用先看价格和号码类型。老板 2026-12-19 发来链接点选收藏，未安装未注册。
+## CRM 定制备选（待逐个测试）
 
-## CRM 定制备选（已复刻，待逐个测试）
-
-2026-12-08 复刻到 Anni566 账号，逐个部署测试，选定后再按公司需求定制修改。Twenty 已在 209 上部署在用，复刻是为了以后改代码做准备；Django CRM 已在 lenon-py 上测过，不再复刻。
+2026-12-24 核查：除 Twenty 外复刻链接已失效，只留原仓库链接。Twenty 已在 209 上部署在用；Django CRM 已在 lenon-py 上测过。
 
 ### [Twenty](https://github.com/Anni566/twenty)（原仓库 [twentyhq/twenty](https://github.com/twentyhq/twenty)）
 开源 CRM 里的头牌，AI 原生，★61,991。**状态**：已在 209 上部署在用（crm.ansen.eu.cc），待定定制方向。
 
-### [Comp AI CRM](https://github.com/Anni566/crm)（原仓库 [trycompai/crm](https://github.com/trycompai/crm)）
+### [Comp AI CRM](https://github.com/trycompai/crm)
 为 AI Agent 设计的新派 CRM，★12,388。**状态**：待测试。
 
-### [CordysCRM](https://github.com/Anni566/CordysCRM)（原仓库 [1Panel-dev/CordysCRM](https://github.com/1Panel-dev/CordysCRM)）
+### [CordysCRM](https://github.com/1Panel-dev/CordysCRM)
 飞致云（1Panel 团队）的中文原生 AI CRM，Docker 一行命令部署，支持企微、钉钉、飞书，★2,890。**状态**：待测试，最贴合国内小团队。
 
-### [Krayin](https://github.com/Anni566/laravel-crm)（原仓库 [krayin/laravel-crm](https://github.com/krayin/laravel-crm)）
+### [Krayin](https://github.com/krayin/laravel-crm)
 Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290。**状态**：待测试。
 
-### [EspoCRM](https://github.com/Anni566/espocrm)（原仓库 [espocrm/espocrm](https://github.com/espocrm/espocrm)）
+### [EspoCRM](https://github.com/espocrm/espocrm)
 天生为定制而生，不写代码就能加字段、加实体、配工作流，★3,704。**状态**：待测试。
 
-### [Relaticle](https://github.com/Anni566/relaticle)（原仓库 [relaticle/relaticle](https://github.com/relaticle/relaticle)）
+### [Relaticle](https://github.com/relaticle/relaticle)
 专门给 AI Agent 用的 CRM，Laravel + Filament，原生带 MCP，Agent 能直接读写客户、商机数据，★1,962。**状态**：待测试。
 
-### [NocoBase](https://github.com/Anni566/nocobase)（原仓库 [nocobase/nocobase](https://github.com/nocobase/nocobase)）
+### [NocoBase](https://github.com/nocobase/nocobase)
 开源低代码平台，★25,160，国内团队出品，能用 CRM 模板搭出客户管理系统。**状态**：待测试；注意它是平台不是现成的 CRM，真要搭再动手。
 
-### [OpenOutreach](https://github.com/Anni566/OpenOutreach)（原仓库 [eracle/OpenOutreach](https://github.com/eracle/OpenOutreach)）
+### [OpenOutreach](https://github.com/eracle/OpenOutreach)
 开源 AI 拓客工具，★3,978，描述产品后自动找匹配的 B2B 客户、解释为什么合适。**状态**：待测试；外贸冷启动找新客户用，跟拓老客户不沾边，先放着。
 
 ---
@@ -197,4 +193,4 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 - 2026-12-18 追加 AI 副业素材库 7 个仓库（搞钱手册/闲鱼监控/远程工作/TG资源库/awesome/量化交易/公开数据集）：老板要求不收藏帖子、整理收藏这些库
 - 2026-12-18 追加自媒体自动化素材库 4 个仓库（公众号托管/auto-xhs/MatrixMedia/douyin-mcp）：老板点选整理收藏，附风控提醒
 - 2026-12-19 追加达尔文.skill：老板发来链接点选收藏，安装被风险检查拦停先放着，未安装
-- 2026-12-19 追加 AgentPhone skills：老板发来链接点选收藏，未安装未注册
+- 2026-12-24 删除 AgentPhone skills 与 7 条失效复刻链接：老板点选删除
