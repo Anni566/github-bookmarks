@@ -1,4 +1,4 @@
-# GitHub 收藏 · 核心 30
+# GitHub 收藏 · 核心 31
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
 完整候选有 38 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
@@ -88,6 +88,10 @@ OpenAI 的本地语音转文字，离线运行、不用 API Key，模型从小�
 ### [Astryx](https://github.com/meta/astryx)
 Meta 官方开源设计系统，3.7 万星，MIT：内部用了八年、支撑 13000+ 应用的 UI 组件库，150+ 组件、7 套主题、深色模式，专为人和 AI Agent 一起开发设计，Beta。
 **什么时候用**：给老板做网页、空间、CRM 界面时当组件库，界面专业统一。老板 2026-12-24 点选收藏（未安装，用时再装）。
+
+### [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)
+谷歌 Chrome 官方技能包，3.1 万星，Apache-2.0：把最新网页最佳实践和 284 个现代特性指南塞进编程 Agent 上下文，免得 AI 写老式臃肿代码；Chrome、Edge、Firefox、MDN 团队共同维护。
+**什么时候用**：给老板做网页、空间界面时查现代写法，和 Astryx 组件库搭配。老板 2026-12-25 点选收藏（未安装，用时再装）。
 
 ### [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager)
 AI 驱动的 GitHub Star 管理工具：把收藏的仓库自动生成摘要、打标签、分类，能按意思语义搜索，还能追踪发版更新、直接问某个仓库的问题；数据全存本地，支持 Mac / Windows / Linux 桌面端和 Docker 自托管。
@@ -194,3 +198,4 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 - 2026-12-18 追加自媒体自动化素材库 4 个仓库（公众号托管/auto-xhs/MatrixMedia/douyin-mcp）：老板点选整理收藏，附风控提醒
 - 2026-12-19 追加达尔文.skill：老板发来链接点选收藏，安装被风险检查拦停先放着，未安装
 - 2026-12-24 删除 AgentPhone skills 与 7 条失效复刻链接：老板点选删除
+- 2026-12-25 追加 Modern Web Guidance（核心 31）：老板发来链接点选收藏
