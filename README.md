@@ -93,6 +93,10 @@ Meta 官方开源设计系统，3.7 万星，MIT：内部用了八年、支撑 1
 谷歌 Chrome 官方技能包，3.1 万星，Apache-2.0：把最新网页最佳实践和 284 个现代特性指南塞进编程 Agent 上下文，免得 AI 写老式臃肿代码；Chrome、Edge、Firefox、MDN 团队共同维护。
 **什么时候用**：给老板做网页、空间界面时查现代写法，和 Astryx 组件库搭配。老板 2026-12-25 点选收藏（未安装，用时再装）。
 
+### [bo-anh-dien-anh-ai](https://github.com/hungphamwp/bo-anh-dien-anh-ai)
+越南作者的 Claude Code 技能，176 星，MIT：用 1 张照片生成 5 套电影感人像、40 个场景并保持同一张脸，可只取提示词或通过 Muse 批量生成。
+**什么时候用**：给老板做抖音头像、黄河口形象图时借它思路改场景。老板 2026-12-27 点选收藏（未安装，用时审代码）。
+
 ### [GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager)
 AI 驱动的 GitHub Star 管理工具：把收藏的仓库自动生成摘要、打标签、分类，能按意思语义搜索，还能追踪发版更新、直接问某个仓库的问题；数据全存本地，支持 Mac / Windows / Linux 桌面端和 Docker 自托管。
 **什么时候用**：Star 攒多了找不到东西的时候，用它整理、搜索和盯新版。AI 摘要、分类、问答要配 API Key（支持 DeepSeek、OpenRouter 等，或本地 Ollama 不用 Key）；不配也能当普通 Star 管理器用。
@@ -143,10 +147,6 @@ Mac 原生 App 精选清单，约 2000 星：只收 Swift/SwiftUI 写的原生�
 ### [达尔文.skill darwin-skill](https://github.com/alchaincyf/darwin-skill)
 让 Agent 技能自我进化的系统，7378 星，MIT 开源：评估→改进→实测→保留或回滚，核心判据是装上技能后干同一件活是不是真的更好，不是看文档。3.0 用独立评委盲评实跑产出裁决，平局归短的那版，零成本体检脚本扫全部技能找毛病排序。
 **什么时候用**：给 Anna 的自定义技能体检、挑毛病、优化时先跑体检；完整优化要跑 20 多次子 agent，成本高。老板 2026-12-19 发来链接点选收藏；安装被系统执行风险检查拦停，老板说先放着，未安装。
-
-### [Olive](https://github.com/microsoft/Olive)
-微软开源的 AI 模型优化工具：把 Hugging Face 开源模型转换、量化压缩（INT4/INT8）成 ONNX 格式，让模型更小更快，方便在电脑或边缘设备本地运行，也是 Foundry Local 的模型准备工具。
-**什么时候用**：真想在台式机离线跑本地小模型时再拿出来；日常云端助手和 Flow 生视频用不上。老板 2026-12-26 发来链接点选收藏，未安装。
 
 ## CRM 定制备选（待逐个测试）
 
@@ -203,4 +203,4 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 - 2026-12-19 追加达尔文.skill：老板发来链接点选收藏，安装被风险检查拦停先放着，未安装
 - 2026-12-24 删除 AgentPhone skills 与 7 条失效复刻链接：老板点选删除
 - 2026-12-25 追加 Modern Web Guidance（核心 31）：老板发来链接点选收藏
-- 2026-12-26 追加 Olive（核心 32）：老板发来链接点选收藏，未安装
+- 2026-12-27 追加 bo-anh-dien-anh-ai（核心 32）：老板发来链接点选收藏
