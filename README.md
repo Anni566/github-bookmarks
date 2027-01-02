@@ -1,7 +1,7 @@
-# GitHub 收藏 · 核心 37
+# GitHub 收藏 · 核心 45
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
-完整候选有 40 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
+完整候选有 48 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
 
 整理：Anna · 2026-12-02
 
@@ -66,6 +66,55 @@ Google 官方 Agent 技能库，2.66 万星，Apache 开源，几百个技能以
 无关看看：rea（逆向，咱们不用）；orca（bot 舰队并行，成本与复杂度高）；ponytail（少写代码规则，理念可借、不用装）；claw-code（展品性质）；odysseus（自托管工作空间，已有 Muse）；dsh-Go（手机跑 DeepSeek，非主力）；Strata（大模型跑 PC，硬件门槛高）。
 注意什么：只收藏帖子，未安装其中任何项目，未核实星数与功效宣称；涉及免费额度聚合、语音克隆、Agent 自动派活的，先查服务条款、账号风控与数据去向，别把主力账号和重要数据直接交出去。
 **什么时候用**：以后找免费额度聚合、上下文压缩、本地配音、前端审美、营销技能时先翻这份榜单索引，再逐项核实深挖。老板 2027-01-02 点选收藏（未安装，随后深挖 OmniRoute 与 headroom）。
+
+### [OmniRoute](https://github.com/cheaper-inference/OmniRoute)
+是什么：本地 AI 网关（原 diegosouzapw/OmniRoute，现转到 cheaper-inference），MIT。把几百家 AI 提供商的订阅、API key、免费档和本地模型聚合成一个 OpenAI 兼容接口（默认 http://localhost:20128/v1），带智能路由、额度感知、失败自动切换、缓存和 prompt 压缩，可接 Claude Code、Codex、Cursor、Cline、Copilot。仓库宣传的免费 token 总量是各家第三方免费档的聚合估算，不是它自己发的额度。
+怎么用：本地 npm/Docker/桌面版安装后打开面板，逐个接入自己注册的提供商账号或 key，再把编程工具的 base URL 指向本地接口，选 auto 类组合模型让它按额度与可用性切换。
+注意什么：免费要自己逐家注册拿 key，有些走 OAuth/网页 Cookie 有封号与服务条款风险；默认监听与无 key 调用要先收紧，别把接口暴露公网被人刷额度；主力账号不要直接交。咱们已有 Gemini、Cloudflare 等免费额度，真装先审代码、只接正规 API、先小号试。
+**什么时候用**：免费额度不够用、想把多家额度统一成一个接口给编程工具轮换时。老板 2027-01-02 要求从核心 37 榜单逐条收藏（未安装）。
+
+### [headroom](https://github.com/headroomlabs-ai/headroom)
+是什么：本地上下文压缩层，Apache-2.0。在工具输出、日志、文件、RAG 片段和对话历史进 LLM 前先压缩，官方实测四个 Agent 场景省 21–57% 输入 token，重复 JSON/日志可省 90%+，普通散文几乎不省；原文本地缓存可按需取回（可逆）。有 Python/TypeScript 库、本地代理和 MCP 三种形态。
+怎么用：编程 Agent 用 `headroom wrap claude` 一类命令包一层，或起 `headroom proxy` 让 OpenAI 兼容客户端指向它；自己写程序则 `pip install headroom-ai` 后调 compress()。
+注意什么：遥测默认开，真装先关（HEADROOM_TELEMETRY=off 等）；压缩省多少看内容重复度，别拿宣传上限当预期；Anna 日常对话用不上，主要给反重力/Claude Code 这类自带工具输出的编程 Agent 省额度。
+**什么时候用**：编程 Agent 额度吃紧、日志/JSON 输出又长又重复时。老板 2027-01-02 要求从核心 37 榜单逐条收藏（未安装）。
+
+### [VoiceStudio](https://github.com/debpalash/VoiceStudio)
+是什么：全本地语音工作室，AGPL-3.0，号称开源版 ElevenLabs：声音克隆、声音设计、视频配音、听写、转录、有声书，支持多语言，默认引擎 OmniVoice 本地跑，无账号无 key 可断网；有桌面版（Mac/Windows/Linux）、Docker、本地 API 与 MCP。另有闭源 Pro 和云端版是可选付费。
+怎么用：装桌面版或 Docker，下载所需模型，放入干净参考录音克隆声音或用文字描述设计新声音，再输入文案生成配音；也可接本地 API/MCP 让 Agent 调用。
+注意什么：模型文件数 GB，CPU 能跑但慢，有显卡更快；克隆只能用本人或已授权的声音，发布标注 AI 内容，商用前看模型许可证；AGPL 对改后分发有开源义务。咱们已有 Whisper 转录，它补的是文字转语音与配音这一头。
+**什么时候用**：抖音口播配音、公司宣传片旁白、想用自己声音批量出音频又不想上云时。老板 2027-01-02 要求从核心 37 榜单逐条收藏（未安装）。
+
+### [taste-skill](https://github.com/Leonxlnx/taste-skill)
+是什么：给 coding agent 的前端审美技能包，MIT。核心技能 design-taste-frontend 给 Agent 艺术指导、参考图和浏览器自查流程，让它选版式、写文案、做完自己开浏览器检查，少出千篇一律的 AI 模板味页面；另有文案技能，老的专项风格技能已拆到 taste-skill-classics。
+怎么用：`npx skills add Leonxlnx/taste-skill --skill design-taste-frontend` 单装，或走 Claude Code 插件市场；需要 Node 22+ 和 Chrome 系浏览器。给它需求简报和素材，它产出网站/作品集/仪表盘页面。
+注意什么：它是设计指令不是组件库，效果取决于模型与简报质量，仍要人工验收；和已收藏的 Astryx、Modern Web Guidance、shadcn/ui 分工不同（审美指导 vs 组件 vs 现代写法），一个项目别叠太多。装前审 SKILL.md 与脚本。
+**什么时候用**：做公司页面、试衣间/小程序界面、空间页面嫌模板味重时。老板 2027-01-02 要求从核心 37 榜单逐条收藏（未安装）。
+
+### [open-design](https://github.com/nexu-io/open-design)
+是什么：协作式 AI 设计 Agent 工作台，Apache-2.0，本地优先。给一句简报，它调用你已有的 coding agent（或自家云端服务）按选定的设计系统产出原型、网站、幻灯片、图片、视频等，团队在同一项目里评论反馈、Agent 继续改；带技能、设计模板、设计系统与插件，可经 CLI/MCP 接入。
+怎么用：下载桌面版（Mac/Windows，Linux 暂从源码跑）零配置开始，或克隆仓库 Docker 自托管；选设计系统与模板，描述需求，预览后分享给团队改。
+注意什么：它自己不带模型，要么接已有 Agent 订阅/key，要么用其付费云端额度；项目可本地跑，但云模型请求会发到对应服务；产出是代码渲染的原型不是可编辑矢量稿。咱们做页面已有 Anna 直接交付，它更适合多人协作改稿。
+**什么时候用**：要做成套原型/演示稿并多人反复改，或想沉淀公司自己的设计系统时。老板 2027-01-02 要求从核心 37 榜单逐条收藏（未安装）。
+
+### [marketingskills](https://github.com/coreyhaines31/marketingskills)
+是什么：营销技能包，MIT，50 多个 Markdown 技能：转化优化（CRO）、文案、SEO 与 AI 搜索优化、内容策略、分析、投放、邮件、定价、上线、增长工程等，给 Claude Code、Codex、Cursor 等支持 Agent Skills 的工具用。先写一份产品营销上下文文件（产品、目标客户、定位、品牌语气），各技能读它再干活。
+怎么用：`npx skills add coreyhaines31/marketingskills --skill cro copywriting` 按需单装，别全装；或走 Claude Code/Codex 插件市场。先建 product-marketing 上下文，再挑 seo-audit、copywriting、content-strategy 等单项用。
+注意什么：偏海外 SaaS 营销打法，抖音/国内业务要本地化改；部分工具集成是付费合作伙伴推荐，装技能前审 SKILL.md 与附带脚本，别照单买工具。它给打法不给流量，效果靠执行与数据。
+**什么时候用**：写公司介绍页文案、做 SEO、策划获客与老客户拓展话术、抖音选题文案借框架时。老板 2027-01-02 要求从核心 37 榜单逐条收藏（未安装）。
+
+### [paperclip](https://github.com/paperclipai/paperclip)
+是什么：Agent 组织管理平台，Node.js 服务 + React 面板，自托管。把多个已有 Agent（Claude Code、Codex、Cursor、Gemini CLI、OpenClaw 等）当员工管：组织架构、角色汇报链、目标拆解、任务工单、预算上限、审批门、定时心跳与成本统计。它不是 Agent 框架，是管团队的那一层。
+怎么用：Node 24.11+ 环境 `npx paperclipai@latest onboard --yes` 本地起，面板里先定目标、再招 Agent 分角色与预算，审批后它们按工单干活、回报考勤与花费；生产部署接自己的 Postgres。
+注意什么：遥测默认开，真装先关；Agent 实际干活仍烧各自订阅/key 的钱，预算门要设好；咱们 Anna/Luna 已有分工与同步规矩，现阶段只借鉴组织/预算/审批做法，不重复建设一整套平台。
+**什么时候用**：以后 Agent 数量多到管不过来、要统一派活记账审批时，或研究多 Agent 治理打法时。老板 2027-01-02 要求从核心 37 榜单逐条收藏（未安装）。
+
+### [multica](https://github.com/multica-ai/multica)
+是什么：coding agent 团队工作台，源码可用、可自托管。把 Antigravity、Claude Code、Codex、Cursor、Copilot 等已装的 Agent CLI 接到同一块共享看板：像给同事派活一样指派 issue，Agent 在你控制的机器上自己领活、干活、评论汇报，人审 diff 验收；有云端、桌面、移动与自托管（Docker）几种形态。
+怎么用：云端注册直接用，或下载桌面版，或脚本自托管后 `multica setup self-host`；前提是跑活的机器上已装好至少一个 Agent CLI 并登录，Multica 只调度不自带模型。
+注意什么：自托管免费限组织内部使用，看清其许可证条款；Agent 在本机以你的权限干活，派活范围与审批要管好；和 paperclip 定位相近（看板派活 vs 组织治理），真要用二选一。咱们已有 Anna/Luna 分工，先借鉴看板验收流程。
+**什么时候用**：多个编程 Agent 并行干活、想统一看板派活与验收时。老板 2027-01-02 要求从核心 37 榜单逐条收藏（未安装）。
+
 
 ## 学习
 
@@ -241,3 +290,11 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 - 2026-12-29 追加 2026 全球在线教育资源汇总 X 长帖（核心 35）：老板发来链接点选收藏
 - 2027-01-02 追加 pstack（核心 36）：老板发来链接点选收藏，未安装
 - 2027-01-02 追加 2026 GitHub 新库榜 15 项目 X 帖（核心 37）：老板发来链接点选收藏，未安装、星数未核实
+- 2027-01-02 追加 OmniRoute（核心 38）：老板要求榜单有用的逐条收藏，未安装
+- 2027-01-02 追加 headroom（核心 39）：老板要求榜单有用的逐条收藏，未安装
+- 2027-01-02 追加 VoiceStudio（核心 40）：老板要求榜单有用的逐条收藏，未安装
+- 2027-01-02 追加 taste-skill（核心 41）：老板要求榜单有用的逐条收藏，未安装
+- 2027-01-02 追加 open-design（核心 42）：老板要求榜单有用的逐条收藏，未安装
+- 2027-01-02 追加 marketingskills（核心 43）：老板要求榜单有用的逐条收藏，未安装
+- 2027-01-02 追加 paperclip（核心 44）：老板要求榜单有用的逐条收藏，未安装
+- 2027-01-02 追加 multica（核心 45）：老板要求榜单有用的逐条收藏，未安装
