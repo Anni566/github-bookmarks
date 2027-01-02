@@ -1,7 +1,7 @@
-# GitHub 收藏 · 核心 35
+# GitHub 收藏 · 核心 36
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
-完整候选有 38 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
+完整候选有 39 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
 
 整理：Anna · 2026-12-02
 
@@ -52,6 +52,12 @@ Google 官方实验版 Gemini API 命令行：给已有 Agent 装 Gemini 能力�
 ### [google/skills](https://github.com/google/skills)
 Google 官方 Agent 技能库，2.66 万星，Apache 开源，几百个技能以 Google Cloud 企业运维为主（GKE、BigQuery、云安全），咱们用 Oracle+Cloudflare，大部分不需要。筛出 5 个可能有用的：Gemini API、Google Developer Knowledge（查官方开发文档）、Firebase Basics、Google Maps Platform（本地商家工具查地图地点）、Sign In With Google（网站谷歌登录）。
 **什么时候用**：需要上面 5 个之一时，单独装那一个、审过代码再装，不要全装。老板 2026-12-23 点选收藏（未安装）。
+
+### [pstack](https://github.com/cursor/plugins/tree/main/pstack)
+是什么：Cursor 官方插件库 cursor/plugins 里的技能包，作者 poteto（曾在 Meta、Netflix、Cursor 工作，React 核心团队成员）。它不是单个工具，而是一套给 Cursor / Claude Code 的工程打法：核心入口 /poteto-mode 内置 22 种 playbook（调查、修 bug、性能、hillclimb 指标爬坡、运行时/轨迹取证、新功能、重构、原型、视觉对齐、写技能、评估、PR babysit、交付合并、自主长跑、多 PR 并行、接手旧会话、安全暂停、多阶段计划、工作区清理、开 PR 等），另有 /how、/why、/architect、/arena、/swarm、/interrogate、/tdd、/correct、/reflect、/unslop 等单项技能。主张少写代码、写高质量可验证代码，靠多模型分工（默认 Opus 干活、Fable/Gemini 评审等，具体以仓库说明为准）实现可信并行。
+怎么用：Cursor 里 `/add-plugin pstack`；Claude Code 里先 `/plugin marketplace add cursor/plugins` 再 `/plugin install pstack@cursor-plugins`，命令带 pstack: 前缀。装好先跑 /setup-pstack 选推理预算和各角色模型，日常在任务前选 /poteto-mode 再描述任务，它会自动匹配 playbook、列待办并调用其他技能；不确定用哪个先问 /poteto-help。Claude Code 第三方市场默认不自动更新，需手动开启或更新。
+注意什么：咱们主力不是 Cursor 编程，Anna/Luna 已有分工、证据验收、纠错沉淀等类似规矩，直接全装会重复且多模型调用成本高；部分步骤依赖 Cursor 专有功能（如 Bugbot、Automations），Claude Code 版会跳过。真要装先按规矩核官方来源、审代码和权限，不要照单全收它的模型配置。效果数据为作者自述，未独立核实。
+**什么时候用**：研究有哪些值得借鉴的工程打法时翻它，重点看先复现再修、运行时证据验收、多模型对抗评审、纠错分级修复、长任务暂停/接手这几类；或以后真用 Cursor / Claude Code 做大项目时再考虑安装。老板 2027-01-02 点选收藏（未安装，先收藏后一起研究借鉴点）。
 
 ## 学习
 
@@ -225,3 +231,4 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 - 2026-12-28 追加 ai-pose-gallery-zh（核心 33）：老板发来链接点选收藏
 - 2026-12-29 追加 browser-use（核心 34）：老板发来链接点选收藏
 - 2026-12-29 追加 2026 全球在线教育资源汇总 X 长帖（核心 35）：老板发来链接点选收藏
+- 2027-01-02 追加 pstack（核心 36）：老板发来链接点选收藏，未安装
