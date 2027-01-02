@@ -1,7 +1,7 @@
-# GitHub 收藏 · 核心 36
+# GitHub 收藏 · 核心 37
 
 从 X 上介绍开源项目的帖子里精选出来的仓库（外加老板自己在 GitHub 上点选的），每个都写清了「为什么存、什么时候用」。
-完整候选有 39 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
+完整候选有 40 个，索引另存保管；这里只放核心，避免收藏夹变仓库清单。
 
 整理：Anna · 2026-12-02
 
@@ -58,6 +58,14 @@ Google 官方 Agent 技能库，2.66 万星，Apache 开源，几百个技能以
 怎么用：Cursor 里 `/add-plugin pstack`；Claude Code 里先 `/plugin marketplace add cursor/plugins` 再 `/plugin install pstack@cursor-plugins`，命令带 pstack: 前缀。装好先跑 /setup-pstack 选推理预算和各角色模型，日常在任务前选 /poteto-mode 再描述任务，它会自动匹配 playbook、列待办并调用其他技能；不确定用哪个先问 /poteto-help。Claude Code 第三方市场默认不自动更新，需手动开启或更新。
 注意什么：咱们主力不是 Cursor 编程，Anna/Luna 已有分工、证据验收、纠错沉淀等类似规矩，直接全装会重复且多模型调用成本高；部分步骤依赖 Cursor 专有功能（如 Bugbot、Automations），Claude Code 版会跳过。真要装先按规矩核官方来源、审代码和权限，不要照单全收它的模型配置。效果数据为作者自述，未独立核实。
 **什么时候用**：研究有哪些值得借鉴的工程打法时翻它，重点看先复现再修、运行时证据验收、多模型对抗评审、纠错分级修复、长任务暂停/接手这几类；或以后真用 Cursor / Claude Code 做大项目时再考虑安装。老板 2027-01-02 点选收藏（未安装，先收藏后一起研究借鉴点）。
+
+### [2026 GitHub 新库榜 15 项目（X 帖）](https://x.com/denziideng/status/2139134255200661627)
+是什么：Denzii（@denziideng）2027-01-02 发布的 X 帖，盘点 2026 年 GitHub 新库榜 15 个项目，称合计 225 万星、第一名 51.8 万星，全是给 AI 打下手的工具。星数、排名、许可证分布（帖称 MIT 9 个、AGPL-3.0 3 个、Apache-2.0 2 个、1 个未标）均为作者说法，收藏时未逐一独立核实；帖中部分 GitHub 链接在 X 页面被截断显示，下表只写项目名、不补猜完整仓库地址，真要用时先按项目名核官方仓库。15 个项目为：1 rea（让 coding agent 逆向 App/游戏/网站，返回函数、模块、网络请求证据，走 MCP，可接 Hopper/Ghidra/IDA）；2 orca（用自己订阅跑 bot 舰队，Claude Code/Codex 在隔离 git worktree 并行，桌面/手机/远程续跑）；3 ponytail（让 AI 像最懒资深开发思考、少写代码的规则集）；4 claw-code（Rust 写的 Agent 自管理博物馆展品，全程无人工干预）；5 VoiceStudio（本地语音克隆，3 秒参考音频零样本合成，无账号无 key 可断网）；6 taste-skill（给 coding agent 注入审美规则，改善前端模板味）；7 paperclip（给 Agent 建组织架构、角色汇报链）；8 open-design（协作式 AI 设计工作台，按设计系统出原型）；9 OmniRoute（把几十家 AI 提供商免费额度聚合成 OpenAI 兼容接口，自动路由、额度感知、失败切换、prompt 压缩）；10 odysseus（自托管 AI 工作空间，本地模型后端，MIT）；11 dsh-Go（手机跑 DeepSeek Harness 的社区客户端，全平台）；12 headroom（在内容进 LLM 前压缩工具输出/日志/RAG/对话历史，号称省 60–95% token 且可逆）；13 Strata（让 125B 大模型在普通 PC 跑，GPU 热缓存+CPU 冷计算+SSD 查表，要求至少 32GB 内存加显存）；14 marketingskills（Markdown 营销技能包：CRO、文案、SEO、分析、投放、邮件、增长）；15 multica（把 Claude Code/Codex 接到共享看板派活验收，可自托管）。
+怎么用：当索引翻，不要照单全装。先按下面分组挑候选，再逐个打开官方仓库核星数、许可证、最近提交、安装方式、是否要 API key/订阅/付费、数据是否上云，审代码后再决定装不装。星标只代表关注度不代表质量。
+对咱们有用：OmniRoute（免费额度聚合切换，羊毛向，优先深挖）；headroom（压缩上下文省 token，优先深挖）；VoiceStudio（本地语音克隆，抖音配音可能用，注意声音克隆授权与标注）；taste-skill / open-design（前端审美，试衣间/小程序/公司页面有用）；marketingskills（营销文案 SEO，抖音与公司业务有用）；paperclip / multica（Agent 组织与看板派活，Anna/Luna 已有分工，只借鉴不重复建设）。
+无关看看：rea（逆向，咱们不用）；orca（bot 舰队并行，成本与复杂度高）；ponytail（少写代码规则，理念可借、不用装）；claw-code（展品性质）；odysseus（自托管工作空间，已有 Muse）；dsh-Go（手机跑 DeepSeek，非主力）；Strata（大模型跑 PC，硬件门槛高）。
+注意什么：只收藏帖子，未安装其中任何项目，未核实星数与功效宣称；涉及免费额度聚合、语音克隆、Agent 自动派活的，先查服务条款、账号风控与数据去向，别把主力账号和重要数据直接交出去。
+**什么时候用**：以后找免费额度聚合、上下文压缩、本地配音、前端审美、营销技能时先翻这份榜单索引，再逐项核实深挖。老板 2027-01-02 点选收藏（未安装，随后深挖 OmniRoute 与 headroom）。
 
 ## 学习
 
@@ -232,3 +240,4 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 - 2026-12-29 追加 browser-use（核心 34）：老板发来链接点选收藏
 - 2026-12-29 追加 2026 全球在线教育资源汇总 X 长帖（核心 35）：老板发来链接点选收藏
 - 2027-01-02 追加 pstack（核心 36）：老板发来链接点选收藏，未安装
+- 2027-01-02 追加 2026 GitHub 新库榜 15 项目 X 帖（核心 37）：老板发来链接点选收藏，未安装、星数未核实
