@@ -22,8 +22,10 @@ Google 官方开源的终端 AI 编程 Agent，个人用户登录 Google 账号�
 **什么时候用**：想在终端里让 AI 写代码、改项目、排查问题时，先试这个。
 
 ### [gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)
-Google 官方实验版 Gemini API 命令行：给已有 Agent 装 Gemini 能力，文本、多模态分析、生图、配音、音乐、视频、转录、后台托管 Agent，一个二进制全包，还自带技能安装和 --dry-run 预览。
-**什么时候用**：想给抖音配音、批量生图，或把 Gemini key 升付费档后用媒体能力时。注意免费档只能跑 gemini-4-hydrogen，默认模型和生图/生视频/音乐都要付费 key；现有 Gemini 连接器已够文本用，先收藏未安装。
+是什么：Google 官方实验版（beta）Gemini API 命令行 `gemini-api`，Apache-2.0，一个无状态 Go 二进制（macOS/Linux/Windows）。给已有 Agent（反重力、Claude Code、Codex、Cursor 等）装 Gemini 能力：文本生成、多模态分析（PDF/媒体/YouTube）、生图/改图、视频、音乐、语音合成、转录、结构化决策、后台托管 Agent/Deep Research，自带技能安装、`--dry-run` 离线预览、`--help/--usage/--schema` 自描述。注意它不是交互式编程 Agent，与已弃用的 `@google/gemini-cli` 不是一回事；写进应用代码应走 GenAI SDK。
+怎么用：装好二进制后 `gemini-api auth login` 或设 `GEMINI_API_KEY`，如 `gemini-api generate "..."`、`gemini-api image "..." --out ./assets/`、`gemini-api tts "..." --out welcome.wav`、`gemini-api analyze -i report.pdf "..."`、`gemini-api transcribe -i interview.mp4 --format srt`；`gemini-api install-skill --agent antigravity` 可把技能装进编程 Agent 让它自动调用。媒体/转录结果写本地文件、只回路径，不把 base64 塞进上下文。
+注意什么：**默认模型和生图/生视频/音乐等媒体能力要付费 API key**，免费档有限（旧记：免费档只能跑 gemini-4-hydrogen，具体以官网当期为准），别拿免费 key 预期媒体全开；beta 阶段版本间可能有破坏性变更，自动化里锁版本。咱们已有 Gemini API 连接器，文本用途重复；真要装先核官方来源、审安装脚本，不要管道一键装。
+**什么时候用**：想给台式机反重力/Codex 一站式加生图、配音、转录、深度研究，或把 Gemini key 升付费档后批量跑媒体任务时。老板 2026-12-12 首次点选收藏，2027-01-02 再次发来确认收藏（已在库中，不重复编号，未安装）。
 
 ### [Playwright](https://github.com/microsoft/playwright)
 微软出品的浏览器自动化框架，能让 Agent 自己开真实浏览器跑页面、截图验收。
@@ -305,3 +307,4 @@ Laravel 写的纯 CRM，社区最大，代码干净改起来顺手，★24,290�
 - 2027-01-02 追加 paperclip（核心 44）：老板要求榜单有用的逐条收藏，未安装
 - 2027-01-02 追加 multica（核心 45）：老板要求榜单有用的逐条收藏，未安装
 - 2027-01-02 追加 BrowserSkill（核心 46）：老板发来链接点选收藏并转 Luna，未安装
+- 2027-01-02 复核 gemini-api-cli：老板再次发来点选收藏，已在库中（2026-12-12 首次收藏）不重复编号，条目补详细说明，未安装、媒体能力需付费 key
